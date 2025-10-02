@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Saudação Pessoa</title>
+  </head>
+  <body>
+    <input type="text" id="Texto" disabled />
+    <button onclick="mostrarSaudacao()">Mostrar Saudação</button>
+
+    <script type="module">
+      // Fazendo a importacao da classe Pessoa para ela ficar disponivel para uso-+..+-
+      import { Pessoa } from "./Pessoa.js";
+
+      const nome = "Carlos";
+      const idade = 17;
+      const altura = 1.8;
+      const peso = 76;
+
+      const pessoa = new Pessoa(nome, idade, altura, peso);
+
+      window.mostrarSaudacao = function () {
+        pessoa.saudacoes();
+      };
+    </script>
+  </body>
+</html>
